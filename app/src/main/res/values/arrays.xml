@@ -1,0 +1,12 @@
+<resources>
+    <!-- Reply Preference -->
+    <string-array name="setting_application_mode">
+        <item>Whitelist</item>
+        <item>Blacklist</item>
+    </string-array>
+
+    <string-array name="setting_application_mode_value">
+        <item>disallowed</item>
+        <item>allowed</item>
+    </string-array>
+</resources>

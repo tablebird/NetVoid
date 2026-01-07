@@ -1,0 +1,52 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <EditTextPreference
+        android:defaultValue="10.0.2.2/24\nfd00:1:2:3::2/64"
+        android:key="address"
+        android:title="@string/settings_route_address"
+        app:useSimpleSummaryProvider="true"/>
+    <EditTextPreference
+        android:defaultValue="0.0.0.0/0\n::/0"
+        android:key="routes"
+        android:title="@string/settings_route"
+        app:useSimpleSummaryProvider="true" />
+    <EditTextPreference
+        android:defaultValue="8.8.8.8\n2001:4860:4860::8888"
+        android:key="dns_servers"
+        android:title="@string/settings_dns_servers"
+        app:useSimpleSummaryProvider="true" />
+
+    <PreferenceCategory android:title="@string/setting_application_title"
+        android:summary="@string/setting_application_summary">
+        <ListPreference
+            android:key="application_mode"
+            android:title="@string/setting_application_mode"
+            android:defaultValue="disallowed"
+            android:entryValues="@array/setting_application_mode_value"
+            android:entries="@array/setting_application_mode"
+            app:useSimpleSummaryProvider="true"/>
+        <SwitchPreferenceCompat
+            android:key="application_self"
+            android:defaultValue="true"
+            android:title="@string/setting_application_disallowed_self"/>
+        <MultiSelectListPreference
+            android:key="application_packages"
+            android:title="@string/setting_application_disallowed_packages"
+            app:useSimpleSummaryProvider="true"/>
+
+    </PreferenceCategory>
+
+
+    <PreferenceCategory app:title="@string/settings_start_title">
+
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:key="boot_startup"
+            app:summaryOff="@string/settings_boot_startup_off"
+            app:summaryOn="@string/settings_boot_startup_on"
+            app:title="@string/settings_boot_startup" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
